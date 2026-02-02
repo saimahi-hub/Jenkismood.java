@@ -1,6 +1,6 @@
 import java.util.Random;
 
-public class JenkinsMood {
+public class Jenkinsmood {
     public static void main(String[] args) {
 
         String[] moods = {
